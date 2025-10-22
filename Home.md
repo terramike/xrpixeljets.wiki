@@ -1,6 +1,6 @@
 Welcome to the xrpixeljets wiki!
 
-# XRPixel Jets: Dogfight — Mothership Mode
+# XRPixel Jets: Dogfight — Mothership [DEMO] Mode (In development live - may sometimes be unresponsive.) 
 
 A fast, turn-based farming clicker on the XRP Ledger (XRPL). Load your **XRPixel Jet** NFTs, form a squad (Main + optional Wingman), and run instant-turn missions/waves to earn **JetFuel**. Use JetFuel to upgrade your **Mothership** and climb endless waves.
 
