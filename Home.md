@@ -4,10 +4,10 @@ Welcome to the XRPixel Jets wiki! This page is your launchpad for playing, earni
 
 ## TL;DR (Quick Start)
 
-1. Install the **Crossmark** wallet (Chrome extension).
-2. Go to **mykeygo.io/jets** and click **Connect**.
-3. Click **Set Trustline** to add the **JETS** token (issuer + hex enforced in UI).
-4. **Mint or bring an XRPixel Jet NFT**, then pick **Main** and **Wing** jets.
+1. Install the **[Crossmark wallet](https://crossmark.io)** (Chrome extension).
+2. Go to **[mykeygo.io/jets](https://mykeygo.io/jets)** and click **Connect**.
+3. Click [**Set Trustline**](https://xmagnetic.org/dex/JETS%2BrHz5qqAo57UnEsrMtw5croE4WnK3Z3J52e_XRP%2BXRP?network=mainnet&currency=JETS&issuer=rHz5qqAo57UnEsrMtw5croE4WnK3Z3J52e) to add the **JETS** token (issuer + hex enforced in UI).
+4. **[Mint](https://xrp.cafe/collection/jets) or bring an XRPixel Jet NFT**, then pick **Main** and **Wing** jets.
 5. Play missions → earn **JetFuel** (in-game).
 6. When you’re ready, **Claim** to receive **on-ledger JETS** to your wallet.
 
